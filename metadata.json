@@ -1,0 +1,6 @@
+{
+  "name": "Universal Design Intelligence",
+  "description": "استودیو و پکیج اسکیل جامع هوش طراحی برای Claude Code و تمامی هوش‌های مصنوعی با تشخیص هوشمند زبان، فرهنگ، سبک بصری و تولید خروجی اجرایی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

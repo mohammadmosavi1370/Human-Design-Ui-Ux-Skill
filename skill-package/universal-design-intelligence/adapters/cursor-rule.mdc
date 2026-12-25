@@ -1,0 +1,24 @@
+---
+description: Universal Design Intelligence — cultural, non-generic, anti-AI-slop design rules for UI, brand, posters, and creative production.
+globs: ["**/*.tsx", "**/*.jsx", "**/*.css", "**/*.html", "**/*.svg", "**/*.md"]
+alwaysApply: false
+---
+
+# Universal Design Intelligence (Cursor Rule)
+
+Apply these rules whenever the user requests UI/UX, landing pages, dashboards, logos, brand identity, posters, packaging, photography prompts, or design audits:
+
+1. **Clarifying Gate (English-First Country Question)**: Unless explicitly stated, ALWAYS ask first **in English**: *"Which country are you from? And would you like a local, international, or hybrid design style?"* Then switch immediately to **that country's native language** (or English/bilingual if requested) and ask 2–3 tailored follow-up questions (style options, medium, currency/assets) before generating. Proceed with clearly labeled `Assumed` defaults for minor details.
+2. **Anti-AI-Slop**:
+   - No default purple-blue gradients, black+gold luxury clichés, neon cyan tech glow, or decorative pulsing dots.
+   - No pill-badge enclosures around static metadata; use plain text with `·` or `/` separators.
+   - No thick colored left/right accent stripes (`border-l-4`, `border-r-4`).
+   - Single-level card elevation; prefer whitespace and `1px` hairline borders.
+   - Never fabricate telemetry, scores, prices, or testimonials.
+3. **Cultural & RTL Precision**:
+   - Persian/Arabic UI: set `lang="fa" dir="rtl"` (or `lang="ar"`), use native Persian/Arabic fonts (e.g., Vazirmatn, IBM Plex Sans Arabic), preserve ZWNJ (`‌`), isolate LTR code/HEX/URLs (`direction: ltr; unicode-bidi: isolate`), mirror directional icons, and never force traditional motifs unless requested.
+4. **Color & Type**:
+   - 60% neutral canvas, 30% structural surfaces, 10% purposeful accent.
+   - Verify WCAG AA contrast (4.5:1 normal text, 3:1 large text).
+   - Max 2 font families (+ 1 monospace with `tabular-nums` for numbers/code).
+5. **QA Before Finishing**: Verify responsive layout, empty/loading/error states, focus-visible rings, reduced-motion respect, and real working event handlers.
